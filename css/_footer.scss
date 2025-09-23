@@ -1,0 +1,75 @@
+@import "vars";
+
+footer {
+  background-color: #f2f0fe;
+  padding: 5vh 10vw;
+}
+
+.footer__follow-links_item a path {
+  transition: 0.3s;
+}
+
+.footer__follow-links_item a:hover path {
+  fill: $greenColor;
+}
+
+.footer__content {
+  display: grid;
+  grid-template: auto / repeat(4, 1fr);
+
+  a {
+    color: #000;
+  }
+
+  h3 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    font-size: 1.4rem;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}
+
+.footer__content .footer__follow-links_list {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.footer__copyright {
+  margin-top: 10vh;
+
+  h4 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 1200px) {
+    .footer__content{
+        grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+        gap: 1rem;
+
+        a{
+            font-size: .9rem;
+        }
+
+        h3{
+            font-size: 1.1rem;
+        }
+    }
+
+    .footer__copyright h4{
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .footer__content{
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+}

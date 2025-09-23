@@ -1,0 +1,31 @@
+@import "vars";
+
+.tasks__title {
+  margin-bottom: 1.2rem;
+}
+
+.tasks__items-list {
+  margin-top: 3vh;
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tasks__item {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1rem;
+
+  img{
+    width: 75px;
+    height: 75px;
+  }
+
+  h3{
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+}

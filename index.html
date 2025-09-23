@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>WorkTap</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <!-- Логотип -->
+        <a href="/" class="header__logo">
+          <img
+            src="assets/icons/worktap 1.svg"
+            alt="Логотип"
+            class="header__logo-image"
+          />
+        </a>
+
+        <!-- Навигационное меню -->
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Биржа</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Ворки</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Конкурсы</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Создать ворк</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Создать заказ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Блок с кнопками -->
+        <div class="header__actions">
+          <button type="button" class="header__button">Регистрация</button>
+          <button type="button" class="header__button">Войти</button>
+        </div>
+
+        <!-- Кнопка бургер-меню для мобильных -->
+        <button type="button" class="header__burger">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="promo">
+        <div class="promo__container">
+          <!-- Текстовая секция -->
+          <div class="promo__content">
+            <h1 class="promo__title">
+              Покупайте фриланс-услуги в <span>два клика</span>
+            </h1>
+            <p class="promo__description">
+              Ворк — единица работы продавца, которую можно купить как товар в
+              магазине
+            </p>
+            <form class="promo__forma" action="">
+              <input placeholder="Что нужно сделать?" type="text" />
+              <button type="submit">Найти</button>
+            </form>
+
+            <div class="promo__heading heading">
+              <h3 class="heading__title">Выберите рубрику, чтобы начать</h3>
+              <ul class="heading__list">
+                <li>
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+
+                    Дизайн</a
+                  >
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Дизайн сайтов</a
+                  >
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Дизайн логотипа</a
+                  >
+                </li>
+                <li>
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Дизайн визиток</a
+                  >
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Арт и иллюстрации</a
+                  >
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Флаера и брошюры</a
+                  >
+                </li>
+                <li>
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Баннеры и стенды</a
+                  >
+                  <a class="unactive" href="">
+                    <svg
+                      width="6"
+                      height="9"
+                      viewBox="0 0 6 9"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0.500114 4.49998C0.500012 4.40148 0.519373 4.30393 0.557085 4.21293C0.594796 4.12193 0.650115 4.03928 0.719864 3.96973L4.46986 0.219728C4.5395 0.150095 4.62216 0.0948586 4.71314 0.0571733C4.80412 0.0194879 4.90164 9.15535e-05 5.00011 9.15527e-05C5.09859 9.1552e-05 5.1961 0.0194879 5.28708 0.0571733C5.37806 0.0948586 5.46073 0.150095 5.53036 0.219728C5.6 0.289362 5.65523 0.372029 5.69292 0.463009C5.7306 0.553989 5.75 0.651502 5.75 0.749978C5.75 0.848455 5.7306 0.945967 5.69292 1.03695C5.65523 1.12793 5.6 1.21059 5.53036 1.28023L2.31061 4.49998L5.53036 7.71973C5.6 7.78936 5.65523 7.87203 5.69292 7.96301C5.7306 8.05399 5.75 8.1515 5.75 8.24998C5.75 8.34846 5.7306 8.44597 5.69292 8.53695C5.65523 8.62793 5.6 8.7106 5.53036 8.78023C5.46073 8.84986 5.37806 8.9051 5.28708 8.94278C5.1961 8.98047 5.09859 8.99987 5.00011 8.99987C4.90164 8.99987 4.80412 8.98047 4.71314 8.94278C4.62216 8.9051 4.5395 8.84986 4.46986 8.78023L0.719864 5.03023C0.650115 4.96067 0.594796 4.87803 0.557085 4.78703C0.519373 4.69603 0.500012 4.59848 0.500114 4.49998Z"
+                        fill="#1DBF73"
+                      />
+                    </svg>
+                    Дизайн презентации</a
+                  >
+                  <a href="">Все подкатегории</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Секция с изображением -->
+          <div class="promo__image">
+            <img
+              src="assets/images/Group 11.png"
+              alt="Фриланс-услуги"
+              class="promo__image-img"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="actualy-works">
+        <h2 class="actualy-works__title">Актуальные ворки</h2>
+        <div class="actualy-works__content">
+          <ul class="actualy-works__list">
+            <li class="actualy-works__item">
+              <div class="actualy-works__item_header">
+                <img
+                  src="assets/images/24fcd4692a55e2577b912f31252342d93dc24f44.png"
+                  alt=""
+                  class="actualy-works__item_avatar"
+                />
+                <p class="actualy-works__item_title">
+                  Сделать дизайн интернет-магазина
+                </p>
+              </div>
+              <p class="actualy-works__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                sed leo at hendrerit dictum diam, enim. Dolor in imperdiet
+                ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc
+                ornare nulla neque, interdum. At pharetra consectetur nec est
+                convallis...
+              </p>
+              <a href="" class="actualy-works__item_link">Посмотреть</a>
+            </li>
+            <li class="actualy-works__item">
+              <div class="actualy-works__item_header">
+                <img
+                  src="assets/images/dc1748c7c9a9cc1158ec1f34860b53ee583176b0.png"
+                  alt=""
+                  class="actualy-works__item_avatar"
+                />
+                <p class="actualy-works__item_title">Верстка landing page</p>
+              </div>
+              <p class="actualy-works__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                sed leo at hendrerit dictum diam, enim. Dolor in imperdiet
+                ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc
+                ornare nulla neque, interdum. At pharetra consectetur nec est
+                convallis...
+              </p>
+              <a href="" class="actualy-works__item_link">Посмотреть</a>
+            </li>
+            <li class="actualy-works__item">
+              <div class="actualy-works__item_header">
+                <img
+                  src="assets/images/3c8f5474376dc2d012cc343ffb48a34db4f48532.png"
+                  alt=""
+                  class="actualy-works__item_avatar"
+                />
+                <p class="actualy-works__item_title">
+                  Сделать дизайн сайта-каталога и посадить на какой нибудь ко...
+                </p>
+              </div>
+              <p class="actualy-works__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                sed leo at hendrerit dictum diam, enim. Dolor in imperdiet
+                ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc
+                ornare nulla neque, interdum. At pharetra consectetur nec est
+                convallis...
+              </p>
+              <a href="" class="actualy-works__item_link">Посмотреть</a>
+            </li>
+            <li class="actualy-works__item">
+              <div class="actualy-works__item_header">
+                <img
+                  src="assets/images/c832668ea2483d22124deffdce1f99bb68cbad49 (1).png"
+                  alt=""
+                  class="actualy-works__item_avatar"
+                />
+                <p class="actualy-works__item_title">Продвижение instagram</p>
+              </div>
+              <p class="actualy-works__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                sed leo at hendrerit dictum diam, enim. Dolor in imperdiet
+                ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc
+                ornare nulla neque, interdum. At pharetra consectetur nec est
+                convallis...
+              </p>
+              <a href="" class="actualy-works__item_link">Посмотреть</a>
+            </li>
+            <li class="actualy-works__item">
+              <div class="actualy-works__item_header">
+                <img
+                  src="assets/images/b3fabd223ee1d7a99b08f4684290bf4c91bd6fd4.png"
+                  alt=""
+                  class="actualy-works__item_avatar"
+                />
+                <p class="actualy-works__item_title">
+                  Срочно! Нужен веб дизайнер!
+                </p>
+              </div>
+              <p class="actualy-works__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                sed leo at hendrerit dictum diam, enim. Dolor in imperdiet
+                ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc
+                ornare nulla neque, interdum. At pharetra consectetur nec est
+                convallis...
+              </p>
+              <a href="" class="actualy-works__item_link">Посмотреть</a>
+            </li>
+            <li class="button-upload-items">
+              <button>Смотреть все ворки</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="top-users">
+        <h2 class="top-users__title">Топ фрилансеров</h2>
+        <div class="top-users__content">
+          <ul class="top-users__list">
+            <li class="top-users__user">
+              <div class="top-users__user_info">
+                <div class="top-users__user_logo">
+                  <img
+                    src="assets/images/c832668ea2483d22124deffdce1f99bb68cbad49 (1).png"
+                    alt=""
+                  />
+                </div>
+                <div class="top-users__user_content">
+                  <p class="top-users__user_name">Марина Королёва</p>
+                  <p class="top-users__user_prof">Разработчик PHP</p>
+                  <p class="top-users__user_projects-count">
+                    Выполено проектов: 65
+                  </p>
+                  <div class="top-users__user_raiting">
+                    <img src="assets/images/Group 17.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <a href="" class="top-users__user_link">Написать</a>
+            </li>
+            <li class="top-users__user">
+              <div class="top-users__user_info">
+                <div class="top-users__user_logo">
+                  <img
+                    src="assets/images/c832668ea2483d22124deffdce1f99bb68cbad49 (1).png"
+                    alt=""
+                  />
+                </div>
+                <div class="top-users__user_content">
+                  <p class="top-users__user_name">Марина Королёва</p>
+                  <p class="top-users__user_prof">Разработчик PHP</p>
+                  <p class="top-users__user_projects-count">
+                    Выполено проектов: 65
+                  </p>
+                  <div class="top-users__user_raiting">
+                    <img src="assets/images/Group 17.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <a href="" class="top-users__user_link">Написать</a>
+            </li>
+            <li class="top-users__user">
+              <div class="top-users__user_info">
+                <div class="top-users__user_logo">
+                  <img
+                    src="assets/images/2660b9322a16d64cb9c9a8da3815a07c5bd4ff56.png"
+                    alt=""
+                  />
+                </div>
+                <div class="top-users__user_content">
+                  <p class="top-users__user_name">Семён Сергеев</p>
+                  <p class="top-users__user_prof">Копирайтер</p>
+                  <p class="top-users__user_projects-count">
+                    Выполено проектов: 104
+                  </p>
+                  <div class="top-users__user_raiting">
+                    <img src="assets/images/Group 17.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <a href="" class="top-users__user_link">Написать</a>
+            </li>
+            <li class="top-users__user">
+              <div class="top-users__user_info">
+                <div class="top-users__user_logo">
+                  <img
+                    src="assets/images/aa8b29aa40ce32c4e81175f0472e59a678857f6f.png"
+                    alt=""
+                  />
+                </div>
+                <div class="top-users__user_content">
+                  <p class="top-users__user_name">Ангелина Сорокина</p>
+                  <p class="top-users__user_prof">Дизайнер сайтов</p>
+                  <p class="top-users__user_projects-count">
+                    Выполено проектов: 25
+                  </p>
+                  <div class="top-users__user_raiting">
+                    <img src="assets/images/Group 17.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <a href="" class="top-users__user_link">Написать</a>
+            </li>
+            <li class="top-users__user">
+              <div class="top-users__user_info">
+                <div class="top-users__user_logo">
+                  <img
+                    src="assets/images/30d229e487ba9b1c36e53d21d9da9e94111af320 (1).png"
+                    alt=""
+                  />
+                </div>
+                <div class="top-users__user_content">
+                  <p class="top-users__user_name">Наталья Захарова</p>
+                  <p class="top-users__user_prof">Motion дизайнер</p>
+                  <p class="top-users__user_projects-count">
+                    Выполено проектов: 71
+                  </p>
+                  <div class="top-users__user_raiting">
+                    <img src="assets/images/Group 17.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <a href="" class="top-users__user_link">Написать</a>
+            </li>
+            <li class="button-upload-items">
+              <button>Смотреть все ворки</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="tasks">
+        <h2 class="tasks__title">Как решать задачи на WorkTap?</h2>
+        <p class="tasks__subtitle">
+          Идеально подходит для бизнеса и частных лиц
+        </p>
+        <ul class="tasks__items-list">
+          <li class="tasks__item">
+            <img src="assets/icons/Group (8).svg" alt="" />
+            <h3>Выберите услугу</h3>
+            <p>
+              В супермаркете WorkTap представлен широкий выбор услуг от
+              квалифицированных специалистов.
+            </p>
+          </li>
+          <li class="tasks__item">
+            <img src="assets/icons/Group 23.svg" alt="" />
+            <h3>Оплатите</h3>
+            <p>
+              Деньги будут перечислены продавцу после того, как он выполнит
+              работу, и вы её одобрите.
+            </p>
+          </li>
+          <li class="tasks__item">
+            <img src="assets/icons/Group (9).svg" alt="" />
+            <h3>Получите результат</h3>
+            <p>
+              Наш супермаркет гарантирует вам возврат средств в полном объёме в
+              случае невыполнения заказа.h
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="help">
+        <img
+          class="help__image"
+          src="assets/images/b228c26520b8f56bd3ae16d31f2c92793d3ee85a-Photoroom.png"
+          alt=""
+        />
+
+        <h2 class="help__title">Как WorkTap помогает бизнесу?</h2>
+
+        <ul class="help__list">
+          <li class="help__item">
+            <img
+              src="assets/icons/credit-card 1.svg"
+              alt=""
+              class="help__item_icon"
+            />
+            <h3 class="help__item_title">
+              Оплачивайте с р/с или карты компании
+            </h3>
+          </li>
+          <li class="help__item">
+            <img
+              src="assets/icons/money (1) 1.svg"
+              alt=""
+              class="help__item_icon"
+            />
+            <h3 class="help__item_title">
+              Экономьте до 87% бюджета на фрилансе
+            </h3>
+          </li>
+          <li class="help__item">
+            <img
+              src="assets/icons/clock 1.svg"
+              alt=""
+              class="help__item_icon"
+            />
+            <h3 class="help__item_title">
+              Экономьте до 75% времени на решении фриланс задач
+            </h3>
+          </li>
+        </ul>
+
+        <p class="help__desc">WorkTap — быстро, просто и безопасно!</p>
+        <a href="" class="help__link">Начать!</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__categories">
+          <h3 class="footer__categories_title">Топ категории</h3>
+          <ul class="footer__categories_list">
+            <li class="footer__categories_item categories_item">
+              <a href="">Тексты и переводы</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">Разработка</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">Дизайн</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">Аудио, видео монтаж</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">Соцсети и реклама</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">Бизнес и жизнь</a>
+            </li>
+            <li class="footer__categories_item categories_item">
+              <a href="">SEO и оптимизация</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__about-project">
+          <h3 class="footer__about-project_title">О Проекте</h3>
+          <ul class="footer__about-project">
+            <li class="footer__about-project_item"><a href="">О Нас</a></li>
+            <li class="footer__about-project_item">
+              <a href="">Как Это Работает</a>
+            </li>
+            <li class="footer__about-project_item">
+              <a href="">Политика Приватности</a>
+            </li>
+            <li class="footer__about-project_item">
+              <a href="">Правила Пользования </a>
+            </li>
+            <li class="footer__about-project_item">
+              <a href="">Пресса о нас</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__support">
+          <h3 class="footer__support_title">Поддержка</h3>
+          <ul class="footer__support_list">
+            <li class="footer__support_item"><a href="">Контакты</a></li>
+            <li class="footer__support_item">
+              <a href="">Политика Безопасности</a>
+            </li>
+            <li class="footer__support_item"><a href="">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__follow-links">
+          <h3 class="footer__follow-links_title">Follow</h3>
+          <ul class="footer__follow-links_list">
+            <li class="footer__follow-links_item">
+              <a href="">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M0 25.1396C0 37.5687 9.02708 47.9042 20.8333 50V31.9437H14.5833V25H20.8333V19.4438C20.8333 13.1937 24.8604 9.72292 30.5562 9.72292C32.3604 9.72292 34.3062 10 36.1104 10.2771V16.6667H32.9167C29.8604 16.6667 29.1667 18.1937 29.1667 20.1396V25H35.8333L34.7229 31.9437H29.1667V50C40.9729 47.9042 50 37.5708 50 25.1396C50 11.3125 38.75 0 25 0C11.25 0 0 11.3125 0 25.1396Z"
+                    fill="#222222"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="footer__follow-links_item">
+              <a href="">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M25 0C11.1942 0 0 11.1942 0 25C0 38.8058 11.1942 50 25 50C38.8058 50 50 38.8058 50 25C50 11.1942 38.8058 0 25 0ZM37.0145 18.8449C37.0312 19.1071 37.0312 19.3806 37.0312 19.6484C37.0312 27.8404 30.7924 37.2768 19.3917 37.2768C15.8761 37.2768 12.6172 36.2556 9.87165 34.4978C10.3739 34.5536 10.8538 34.5759 11.3672 34.5759C14.269 34.5759 16.9364 33.5938 19.0625 31.9308C16.3393 31.875 14.0513 30.0893 13.2701 27.6339C14.2243 27.7734 15.0837 27.7734 16.0658 27.5223C14.6637 27.2374 13.4033 26.4759 12.499 25.3671C11.5946 24.2583 11.102 22.8706 11.1049 21.4397V21.3616C11.9252 21.8248 12.8906 22.1094 13.9007 22.1484C13.0516 21.5826 12.3552 20.8159 11.8734 19.9165C11.3915 19.017 11.1391 18.0126 11.1384 16.9922C11.1384 15.8371 11.4397 14.7824 11.981 13.8672C13.5374 15.7831 15.4795 17.3501 17.6812 18.4663C19.8828 19.5825 22.2947 20.223 24.76 20.346C23.8839 16.1328 27.0312 12.7232 30.8147 12.7232C32.6004 12.7232 34.2076 13.471 35.3404 14.6763C36.7411 14.4141 38.0804 13.8895 39.2746 13.1864C38.8114 14.6205 37.8404 15.8315 36.5513 16.596C37.8013 16.4621 39.0067 16.1161 40.1228 15.6306C39.2801 16.8694 38.2254 17.9688 37.0145 18.8449Z"
+                    fill="#222"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="footer__follow-links_item">
+              <a href="">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M25 0C11.1927 0 0 11.1927 0 25C0 38.8073 11.1927 50 25 50C38.8073 50 50 38.8073 50 25C50 11.1927 38.8073 0 25 0ZM18.8802 35.362H13.8177V19.0703H18.8802V35.362ZM16.3177 17.0703C14.7187 17.0703 13.6849 15.9375 13.6849 14.5365C13.6849 13.1068 14.75 12.0078 16.3828 12.0078C18.0156 12.0078 19.0156 13.1068 19.0469 14.5365C19.0469 15.9375 18.0156 17.0703 16.3177 17.0703ZM37.3698 35.362H32.3073V26.3333C32.3073 24.2318 31.5729 22.8047 29.7422 22.8047C28.3438 22.8047 27.513 23.7708 27.1458 24.7005C27.0104 25.0312 26.9766 25.5 26.9766 25.9661V35.3594H21.9115V24.2656C21.9115 22.2318 21.8464 20.5312 21.7786 19.0677H26.1771L26.4089 21.3307H26.5104C27.1771 20.2682 28.8099 18.7005 31.5417 18.7005C34.8724 18.7005 37.3698 20.9323 37.3698 25.7292V35.362Z"
+                    fill="#222222"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <h4>Copyright @ 2021  |  WorkTap – Worktap.KZ. All Rights Reserved</h4>
+      </div>
+    </footer>
+  </body>
+</html>

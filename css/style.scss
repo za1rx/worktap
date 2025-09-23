@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "header", "promo", "reset", "actualy-works.scss", "top-users", "tasks",
+  "help", "footer";
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f6fafd;
+}
+
+section {
+  padding: 12vh 10vw;
+}
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 7vh;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  section {
+    padding: 12vh 2vw;
+  }
+}

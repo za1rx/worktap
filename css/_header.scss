@@ -1,0 +1,129 @@
+@import 'vars';
+.header {
+  width: 100%;
+  background: #fff;
+  position: absolute;
+  background-color: transparent;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 70px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.header__logo-image {
+  height: 40px;
+  width: auto;
+}
+
+.header__nav {
+  display: flex;
+}
+
+.header__menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.header__menu-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.header__menu-link:hover {
+  color: $greenColor;
+}
+
+.header__actions {
+  display: flex;
+  gap: 15px;
+}
+
+.header__button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: $greenColor;
+  transition: all 0.3s ease;
+}
+
+.header__button:hover{
+    background-color: $greenColor;
+    color: #fff;
+}
+
+.header__burger {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.header__burger-line {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  margin: 3px 0;
+  transition: 0.3s;
+}
+
+/* Адаптивность */
+@media (max-width: 1050px) {
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .header__menu {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .header__actions {
+    display: none;
+  }
+
+  .header__burger {
+    display: flex;
+  }
+
+  /* Класс для показа меню при клике на бургер */
+  .header__nav--active {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__container {
+    padding: 0 15px;
+  }
+  
+  .header__logo-image {
+    height: 30px;
+  }
+}
